@@ -14,7 +14,7 @@ genmini61 失联时的备用。流程与 genmini61/sarahtaylor 两仓一致。
 ## 环境（codespace 4 核）
 postCreate 自动装：ffmpeg、fonts-noto-cjk、Pillow、numpy，upscale venv（torch cpu、opencv）。
 权重缺了重下：upscale/weights/RealESRGAN_x2plus.pth
-https://github.com/xinntao/RealESRGAN/releases/download/v0.2.1/RealESRGAN_x2plus.pth
+https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.1/RealESRGAN_x2plus.pth
 
 ## 跑一段
 1. 源片放 assets/segN_source.mp4
